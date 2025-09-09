@@ -1,0 +1,27 @@
+Normall Type of test in dotnet
+
+Unit Testing => (Lots of tests written for each every part of test, low cost)
+Integration Testing => (some tests written for each every part of test, some cost) (if you do this then you are also doing unit testing)
+E2E Testing => (less tests written for each every part of test, high cost)
+
+[UI / E2E Tests]  → Few (slow, expensive, but realistic)
+          ▲
+[Integration Tests] → Some (medium speed, good coverage)
+          ▲
+[Unit Tests] → Many (fast, cheap, foundation)
+
+
+Core Integration Testing Steps
+
+There 5 steps in testing
+1. Setup => Installing project, env or database
+2. Dependencies Install (Mocking) => Creating a mocking project if you are using any third parties apis (which we can't control in our test)
+3. Execution => xUnit, nUnit or any testing framework 
+4. Assertion => Testing Use Cases (Real Testing)
+5. Cleaning => After Test Cleaning, For example, if you are using real database, then after test delete data
+
+Project Seperation (Normally in all type of test)
+
+Project Solution
+    => src (Main project to be test)
+    => tests (Testing project)
